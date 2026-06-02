@@ -23,7 +23,7 @@
 static const char *TAG = "swarm";
 
 /* ---- Task parameters ---- */
-#define SWARM_TASK_STACK   3072   /**< 3 KB stack — HTTP client uses ~2.5 KB. */
+#define SWARM_TASK_STACK   6144   /**< 6 KB stack — HTTP client + JSON ingest overflowed 3 KB (stack-overflow reset loop on display build, 2026-06-02). */
 #define SWARM_TASK_PRIO    3
 #define SWARM_TASK_CORE    0
 #define SWARM_HTTP_TIMEOUT 3000  /**< HTTP timeout in ms (Seed responds <100ms on LAN). */
